@@ -1,0 +1,14 @@
+# ============================================
+# .htaccess – Reescritura de URLs para MVC
+# ============================================
+
+# Activamos el motor de reescritura de Apache
+RewriteEngine On
+
+# Redirigimos todas las peticiones a index.php,
+# excepto cuando se trate de archivos o directorios reales
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Enviamos la petición a index.php
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
