@@ -1,0 +1,22 @@
+# Archivos y carpetas sensibles
+/app/config/config.php
+*.env
+*.log
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Configuraciones locales
+.idea/
+.vscode/
+.env
+node_modules/
+vendor/
+
+# Sesiones y caché
+*.session
+*.cache
